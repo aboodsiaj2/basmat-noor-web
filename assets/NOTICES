@@ -2258,6 +2258,10 @@ path_provider_foundation
 path_provider_linux
 path_provider_platform_interface
 path_provider_windows
+shared_preferences
+shared_preferences_android
+shared_preferences_foundation
+shared_preferences_platform_interface
 vector_math
 
 Copyright 2013 The Flutter Authors
@@ -5596,6 +5600,9 @@ flutter_lints
 image_picker_linux
 image_picker_windows
 plugin_platform_interface
+shared_preferences_linux
+shared_preferences_web
+shared_preferences_windows
 xdg_directories
 
 Copyright 2013 The Flutter Authors. All rights reserved.
